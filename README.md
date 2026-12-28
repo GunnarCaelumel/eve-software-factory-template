@@ -130,3 +130,10 @@ With a `callbackUrl` on a host listed in `FACTORY_INTAKE_CALLBACK_HOSTS`, Forema
 - [eve Marketing Team](https://vercel.com/templates/eve/eve-marketing-team)
 - [eve Personal Agent](https://vercel.com/templates/nuxt/eve-personal-agent)
 - [eve Sanity Copilot](https://vercel.com/templates/eve/eve-sanity-copilot)
+
+
+## About This Project
+This is a personal side project built in spare time.
+There is no official support or SLA.
+Maintenance happens when free time is available.
+⭐ Star if you enjoy it.
